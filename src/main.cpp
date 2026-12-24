@@ -20,7 +20,7 @@ void fill(tr::ArgConfig &config) {
 
     std::atomic<std::size_t> index { 0 };
 
-    std::printf("Generating %u Frames across %llu threads\n", config.frames_amount, thread_size);
+    std::printf("Generating %u Frames across %zu threads\n", config.frames_amount, thread_size);
 
     for (std::size_t thread_index = 0; thread_index < thread_size; ++thread_index) {
         thread_list.emplace_back([&]() -> void {
