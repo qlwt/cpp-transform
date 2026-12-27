@@ -17,6 +17,8 @@ add_executable(main
     src/tr/pattern.cpp
 )
 
+add_subdirectory(vendor/sxm)
+
 add_compile_options(
     $<$<CONFIG:Debug>:-pthread>
     $<$<CONFIG:Debug>:-g>
@@ -40,8 +42,6 @@ target_include_directories(main
     PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
-
-add_subdirectory(vendor/sxm)
 
 target_link_libraries(main
     PRIVATE
